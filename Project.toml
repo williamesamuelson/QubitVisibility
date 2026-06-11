@@ -1,6 +1,11 @@
 name = "QubitVisibility"
-[compat]
-julia = "1.12.6"
-DrWatson = "2.19.1"
+
 [deps]
 DrWatson = "634d3b9d-ee7a-5ddf-bec9-22491ea816e1"
+FermionicHilbertSpaces = "82e5dd95-83c3-46b2-a303-acc930c81756"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SymPy = "24249f21-da20-56a4-8eb1-6a02cf4ae2e6"
+
+[compat]
+DrWatson = "2.19.1"
+julia = "1.12.6"
