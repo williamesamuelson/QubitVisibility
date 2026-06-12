@@ -1,8 +1,7 @@
 function visibility(ψ0, ψ1, Hsubs, H)
     Z = ψ0 * ψ0' - ψ1 * ψ1'
     T = ψ0 * ψ1'
-    ZRs = reduced_ops(Z, Hsubs, H)
-    TRs = reduced_ops(T, Hsubs, H)
+    ZRs, TRs = map(op -> reduced_ops(op, Hsubs, H), (Z, T))
     D_loc = norm(norm.(ZRs))
     D_coll = norm(sum(ZRs))
     ϕloc = optimal_phase(TRs)
